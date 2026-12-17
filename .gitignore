@@ -1,2 +1,4 @@
 build
 filters/test.cl
+/target
+Cargo.lock

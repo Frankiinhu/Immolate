@@ -45,6 +45,29 @@ Run:
 ```
 
 
+## Rust Interface
+A zero-dependency Rust crate and CLI (`immolate`) are available at the repository root, exposing both the OpenCL GPU/CPU kernel host (`immolate::opencl`) and a 1:1 native Rust port of the Balatro RNG engine, filters, and analyzers (`immolate::instance`, `immolate::search`, `immolate::analyzer`, `immolate::filters`).
+
+```bash
+# Build and run tests
+cargo build --release
+cargo test
+
+# List OpenCL devices or available filters
+cargo run --release -- --list_devices
+cargo run --release -- --list_filters
+
+# Run an OpenCL filter (same flags as the C CLI)
+cargo run --release -- -f double_legendary -s 1 -n 1000000 -g 256
+
+# Run natively on CPU threads without OpenCL
+cargo run --release -- --cpu -f erratic_flush_five -s 1 -n 100000 -c 10
+
+# Analyze a seed natively in Rust
+cargo run --release -- --analyze ALEEB --deck Ghost --stake Gold
+cargo run --release -- --perkeo-analyze ALEEB
+```
+
 ## Future Plans
 - Full support with all features in Balatro 1.0.
 - Support for AMD GPUs.

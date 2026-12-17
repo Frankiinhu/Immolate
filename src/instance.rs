@@ -4,7 +4,7 @@
 use crate::cache::{NodeKey, NodeSegment, RandomType, RngCache, RngNode, RngSource};
 use crate::items::{
     common_jokers, rare_jokers, uncommon_jokers, vouchers, Card, Item, ItemType, JokerData,
-    JokerStickers, Pack, Rarity, ShopInstance, ShopItem, WeightedItem, ABANDONED_DECK_ORDER,
+    JokerStickers, Rarity, ShopInstance, ShopItem, WeightedItem, ABANDONED_DECK_ORDER,
     BOSSES, CARDS, CHECKERED_DECK_ORDER, DECK_ORDER_PRE_1_0_0_N, ENHANCEMENTS, ITEMS_COUNT,
     LEGENDARY_JOKERS, PACKS, PACKS_TOTAL_WEIGHT, PLANETS, POKER_HANDS, RANKS, SPECTRALS, SUITS,
     TAGS, TAROTS,
